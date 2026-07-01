@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "326903223476",
+    "project_id": "e-commerce-flutter-5e830",
+    "storage_bucket": "e-commerce-flutter-5e830.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:326903223476:android:bf166d87b1e958d3beb3e1",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxLMilRKCdTAQa4SGKP-Qk9U1jQ2aIaEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
